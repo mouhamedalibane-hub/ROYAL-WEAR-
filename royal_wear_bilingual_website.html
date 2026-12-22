@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>ROYAL WEAR — Streetwear</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--muted:#aaa;--white:#f5f5f5;--line:#303030}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090909ef;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:1000;letter-spacing:2px;font-size:22px}.brand span{color:#aaa}
+.links{display:flex;gap:22px;color:#ddd;font-size:14px;align-items:center}.links a:hover{color:#999}
+.lang{background:#222;color:#fff;border:1px solid #555;padding:8px 11px;cursor:pointer;font-weight:bold}
+.hero{min-height:570px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at center,#292929 0,#101010 43%,#090909 72%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;width:520px;height:520px;transform:rotate(-25deg)}.hero:after{width:700px;height:700px}
+.hero-inner{position:relative;z-index:1;padding:70px 15px}.eyebrow{font-size:12px;letter-spacing:5px;color:#bbb}.hero h1{font-size:clamp(48px,10vw,100px);line-height:.9;margin:20px 0;font-weight:1000;letter-spacing:-4px}.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1px #eee}.hero p{color:#c2c2c2;letter-spacing:1px;margin:25px auto;max-width:480px;line-height:1.8}
+.btn{display:inline-block;padding:14px 25px;background:#f5f5f5;color:#090909;font-weight:800;letter-spacing:1px;font-size:12px;border:1px solid #f5f5f5;transition:.2s}.btn:hover{background:transparent;color:#fff}
+section{padding:75px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section-head h2{font-size:30px;margin:0;letter-spacing:1px}.section-head p{color:var(--muted);font-size:13px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:var(--panel);border:1px solid var(--line)}.product-art{height:290px;display:grid;place-items:center;background:linear-gradient(145deg,#252525,#101010);position:relative;overflow:hidden}.product-art:before{content:"";width:145px;height:190px;border:2px solid #777;border-radius:28px 28px 12px 12px;position:absolute;opacity:.6;transform:skew(-4deg)}.product-art:after{content:"RW";font-weight:1000;font-size:48px;letter-spacing:-4px;color:#eee;z-index:1}.product:nth-child(2) .product-art{background:linear-gradient(145deg,#343434,#171717)}.product:nth-child(2) .product-art:after{content:"ROYAL"}.product:nth-child(3) .product-art:after{content:"WEAR"}
+.info{padding:17px}.info h3{margin:0 0 7px;font-size:16px}.info p{margin:0;color:var(--muted);font-size:13px}
+.about{background:#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about h2{font-size:34px;margin:0 0 15px}.about p{color:#bbb;line-height:1.9}.stamp{border:1px solid #555;min-height:240px;display:grid;place-items:center;text-align:center}.stamp strong{font-size:48px;letter-spacing:3px}.stamp small{letter-spacing:5px;color:#aaa}
+.contact{text-align:center}.contact p{color:#aaa;line-height:1.8}.contact .btn{margin-top:12px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#888;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+body[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}body[dir="rtl"] .hero h1{letter-spacing:0}body[dir="rtl"] .eyebrow{letter-spacing:1px}body[dir="rtl"] .section-head{flex-direction:row-reverse}body[dir="rtl"] .about-inner{text-align:right}body[dir="rtl"] .info{text-align:right}
+@media(max-width:700px){.links{gap:10px;font-size:12px}.brand{font-size:18px}.hero{min-height:500px}.grid{grid-template-columns:1fr}.product-art{height:250px}.about-inner{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:8px}}
+</style>
+</head>
+<body dir="ltr">
+<header><div class="wrap"><nav>
+<a class="brand" href="#">ROYAL<span> WEAR</span></a>
+<div class="links"><a href="#shop" data-fr="Boutique" data-ar="المتجر">Boutique</a><a href="#about" data-fr="La marque" data-ar="عن الماركة">La marque</a><a href="#contact" data-fr="Contact" data-ar="اتصل بنا">Contact</a><button class="lang" id="langBtn" type="button">العربية</button></div>
+</nav></div></header>
+<main>
+<section class="hero"><div class="hero-inner">
+<div class="eyebrow" data-fr="MARQUE DE STREETWEAR INDÉPENDANTE" data-ar="ماركة ملابس ستريت وير">MARQUE DE STREETWEAR INDÉPENDANTE</div>
+<h1>ROYAL <span>WEAR</span></h1>
+<p data-fr="Affirme ton style. Avance à ta façon.<br>Des vêtements streetwear pour te démarquer." data-ar="عبّر على ستايلك وامشي بطريقتك.<br>ملابس ستريت وير تخليك مميّز.">Affirme ton style. Avance à ta façon.<br>Des vêtements streetwear pour te démarquer.</p>
+<a class="btn" href="#shop" data-fr="DÉCOUVRIR LA COLLECTION" data-ar="اكتشف المجموعة">DÉCOUVRIR LA COLLECTION</a>
+</div></section>
+<section id="shop"><div class="wrap">
+<div class="section-head"><h2 data-fr="LA COLLECTION" data-ar="المجموعة">LA COLLECTION</h2><p data-fr="Nouveautés bientôt disponibles." data-ar="تشكيلات جديدة قريباً.">Nouveautés bientôt disponibles.</p></div>
+<div class="grid">
+<article class="product"><div class="product-art"></div><div class="info"><h3>RW Signature Hoodie</h3><p data-fr="Noir · Photo et prix à ajouter" data-ar="أسود · أضف صورة المنتج والسعر">Noir · Photo et prix à ajouter</p></div></article>
+<article class="product"><div class="product-art"></div><div class="info"><h3>Royal Oversized Tee</h3><p data-fr="Gris foncé · Photo et prix à ajouter" data-ar="رمادي غامق · أضف صورة المنتج والسعر">Gris foncé · Photo et prix à ajouter</p></div></article>
+<article class="product"><div class="product-art"></div><div class="info"><h3>Street Essential</h3><p data-fr="Style quotidien · Photo et prix à ajouter" data-ar="ستايل يومي · أضف صورة المنتج والسعر">Style quotidien · Photo et prix à ajouter</p></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-inner">
+<div><div class="eyebrow" data-fr="À PROPOS DE LA MARQUE" data-ar="عن الماركة">À PROPOS DE LA MARQUE</div><h2 data-fr="PAS FAIT POUR PASSER INAPERÇU." data-ar="ستايلك ما يتخبّاش.">PAS FAIT POUR PASSER INAPERÇU.</h2><p data-fr="ROYAL WEAR est un concept streetwear inspiré par la confiance, les graphismes forts et le confort au quotidien. Exprime ton style." data-ar="ROYAL WEAR ماركة ستريت وير مستوحاة من الثقة، التصاميم القوية والراحة اليومية. عبّر على ستايلك.">ROYAL WEAR est un concept streetwear inspiré par la confiance, les graphismes forts et le confort au quotidien. Exprime ton style.</p></div>
+<div class="stamp"><div><strong>RW</strong><br><small>STREETWEAR</small></div></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow" data-fr="RESTONS EN CONTACT" data-ar="ابقَ على تواصل">RESTONS EN CONTACT</div><h2 data-fr="PRÊT POUR LE PROCHAIN DROP ?" data-ar="مستعدّين للتشكيلة الجاية؟">PRÊT POUR LE PROCHAIN DROP ?</h2><p data-fr="Pour les commandes et les questions, contactez-nous sur notre page sociale." data-ar="للطلبات والاستفسارات، تواصل معنا عبر صفحتنا على مواقع التواصل.">Pour les commandes et les questions, contactez-nous sur notre page sociale.</p><a class="btn" href="https://www.facebook.com/share/1MWp469fBL/" target="_blank" rel="noopener noreferrer" data-fr="NOUS CONTACTER SUR FACEBOOK" data-ar="تواصل معنا على فيسبوك">NOUS CONTACTER SUR FACEBOOK</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 ROYAL WEAR</span><span data-fr="STREETWEAR · TUNISIE" data-ar="ستريت وير · تونس">STREETWEAR · TUNISIE</span></div></footer>
+<script>
+const btn=document.getElementById('langBtn');let lang='fr';
+btn.addEventListener('click',()=>{lang=lang==='fr'?'ar':'fr';document.documentElement.lang=lang;document.body.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-fr]').forEach(el=>{el.innerHTML=el.dataset[lang]});btn.textContent=lang==='fr'?'العربية':'Français';});
+</script>
+</body></html>
